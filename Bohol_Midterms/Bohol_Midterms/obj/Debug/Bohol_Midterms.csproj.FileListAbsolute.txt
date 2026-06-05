@@ -1,0 +1,15 @@
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms.csproj.AssemblyReference.cache
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\MainWindow.g.cs
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\App.g.cs
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms_MarkupCompile.cache
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms_MarkupCompile.lref
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms.exe
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms.pdb
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\bin\Debug\Bohol_Midterms.exe.config
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\bin\Debug\Bohol_Midterms.exe
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\bin\Debug\Bohol_Midterms.pdb
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\MainWindow.baml
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms.g.resources
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms.Properties.Resources.resources
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms.csproj.GenerateResource.cache
+C:\Users\Pauliniment\OneDrive\Documents\Midterms Bohol\Bohol_Midterms\Bohol_Midterms\obj\Debug\Bohol_Midterms.csproj.CoreCompileInputs.cache
